@@ -1,0 +1,9 @@
+title: Bruce Ng's software development blog
+description: An archive of solutions of programming problems I have faced in my career
+lang: en-US
+theme: minima
+url: "https://brucengdev.github.io"
+baseurl: "/development-articles"
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
